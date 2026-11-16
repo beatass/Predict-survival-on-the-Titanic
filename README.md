@@ -6,7 +6,7 @@ The project is aimed to give the prediction which passengers survived the **Tita
 
 In this study the **exploratory data analysis (EDA)** with visualizations of the Titanic's cruise passengers dataset as well as **different ML algorithms**, such as **XGBoost Classifier, Logistic Regression, KNN, Gaussian Naive Bayes, SVM, Decision Tree and Random Forest** have been performed to make a relevant predictions.
 
-#### The project was created with Python libraries:  
+#### The project was created with Python libraries:   
 
  -  scikit-learn/pandas/numpy.  
 
@@ -50,7 +50,7 @@ KNN | 0.75
 
 #### Running the project:
 
-* To run this project one can use Jupyter Notebook or Google Colab.
+* To run this project one can use **Jupyter Notebook** or **Google Colab**.
 
 ## Files in this repository
 
