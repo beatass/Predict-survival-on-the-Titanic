@@ -2,7 +2,7 @@
 
 The project is aimed to give the prediction which passengers survived the **Titanic's tragedy** using tools of **Machine Learning (ML)**.
 
-## Motivation 
+## Motivation  
 
 In this study the **exploratory data analysis (EDA)** with visualizations of the Titanic's cruise passengers dataset as well as different **ML algorithms**, such as **XGBoost Classifier, Logistic Regression, KNN, Gaussian Naive Bayes, SVM, Decision Tree and Random Forest** have been performed to make a relevant predictions.
 
@@ -14,7 +14,7 @@ In this study the **exploratory data analysis (EDA)** with visualizations of the
 
 In this approach I have focused, in particular, on the survivors of the Titanic's tragedy. After examination if the dataset has any missing values and checking the features within it and their data types, I begin with the EDA analysis. 
 
-**The bar charts of selected categorical features showed as follow**:
+**The bar charts of selected categorical features showed as follow**: 
 
 - The **1st** class more likely survived than other classes and **3rd** class more likely dead than other classes;
 - The **female** more likely survived than **male**;
